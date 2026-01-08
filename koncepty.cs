@@ -297,11 +297,23 @@ namespace PripravaNaTest
             Console.WriteLine("OBRAZCE:");
             Console.WriteLine();
 
+            // ============================================
+            // NASTAVENÍ ROZMĚRŮ OBRAZCŮ
+            // ============================================
+            // TU MŮŽEŠ ZMĚNIT ŠÍŘKU A VÝŠKU PRO VŠECHNY OBRAZCE!
+
+            int vyska = (int)median;                        // Změň na cokoliv, např: int vyska = 7;
+            int sirka = shakerSort[shakerSort.Length - 3];  // Změň na cokoliv, např: int sirka = 10;
+
+            // Alternativně můžeš zadat hodnoty přímo:
+            // int vyska = 6;
+            // int sirka = 7;
+
+            Console.WriteLine($"Rozměry obrazců: výška = {vyska}, šířka = {sirka}");
+            Console.WriteLine();
+
             // VARIANTA 1: KŘÍŽ / PLUS
-            // Výška = medián (6), Šířka = třetí největší (7)
             Console.WriteLine("KŘÍŽ / PLUS:");
-            int vyska = (int)median;
-            int sirka = shakerSort[shakerSort.Length - 3];
 
             for (int i = 0; i < vyska; i++)
             {
